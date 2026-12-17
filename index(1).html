@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explain It Simply</title>
+<script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+<style>
+  :root { color-scheme: light dark; --bg: #eef3ff; --ink: #14213d; --accent: #2b50d8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111a30; --ink: #eef3ff; --accent: #9db2ff; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.6 system-ui, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px; }
+  h1 { line-height: 1.15; margin: 0 0 8px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Explain It Simply</h1>
+  <p>Ask about any topic and get a short, beginner-friendly explanation from your own AI account, using <a href="https://github.com/tensorpass/aiconnect">AI Connect</a>.</p>
+
+  <aiconnect-chat variant="inline"
+    system="You explain topics to beginners. Use plain words, one everyday example, and keep answers under 150 words."
+    suggestions='["What is an API?", "What is a pull request?", "How does the internet work?"]'></aiconnect-chat>
+</main>
+</body>
+</html>
